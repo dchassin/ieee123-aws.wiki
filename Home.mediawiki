@@ -1,0 +1,4 @@
+The ieee123-aws project is a special version of the IEEE 123 node model created for the [http://github.com/dchassin/gridlabd-slac/wiki SLAC version] of GridLAB-D. It is designed to be used with the Amazon Web Services (AWS) GridLAB-D.  
+
+After starting your AWS GridLAB-D system, open your browser and point it to the system's IP address to setup and start the simuliation.
+
